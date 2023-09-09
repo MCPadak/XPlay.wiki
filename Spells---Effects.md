@@ -4,6 +4,10 @@
 
 - Malicious invisible clothes : the target goes naked for others on a failed test.
 
+- Finger attack : 
+Can be used only on a naked character or in stealth mode.
+Target will either enjoy the experience ang gain sex slave or become aggressive. In combat, target also gains Submitted, while the casting character gains Meat shield.
+
 - Seduce : the target goes seduced on a failed test.
 
 - Call of lust : The target gains Lust on a failed test
@@ -12,6 +16,8 @@
 
 - Aura of lust : Cause proximity lust.
 
+- Aura of Sex frenzy : cause proximity sex frenzy.
+
 - Golden river : cause the target to pee on a failed test
 
 - Golden lake : AoE, cause the targets to pee on a failed test
@@ -19,6 +25,10 @@
 - Poo pants : cause Sudden poo on a failed test
 
 - Shit storm : AoE, cause Sudden poo on failed test
+
+- Invoke sex doll : Invoke a naked, inanimated and consentant character.
+
+- Invoke poisonous sex doll : Invoke a naked, inanimated and consentant character, that cause STD
 
 ##Effects :
 
@@ -44,7 +54,7 @@ In combat : ennemies affected will attack others character than the seducer if p
 
 - Proximity lust
 The affected character appears incredibly hot to everyone around !
-Cause lust on failed test.
+Cause lust on failed test, seduced otherwise.
 
 - Lust : 
 Cause erection/dripping wet.
@@ -53,6 +63,11 @@ Cause fun tooltip dialogs for npc/npc, may cause them to leave to a discrete pla
 Cause npc/players special dialog options leading to intense sex and offering various avantages/disavantages afterward.
 In combat : the character in lust will either start masturbating, go Charmed, or will try to abuse the lust inspiring character.
 When the combat is over, the charmed character will ask for sex. If satisfied he will become friendly, otherwise he will turn agressive.
+
+Proximity frenzy : The affected character appears divinely appealing to everyone around, sending them to immédiate madness !
+Cause sex frenzy on failed test, lust otherwise.
+
+Sex frenzy : Affected character gains erection/dripping wet and will try to abuse anyone in sight, friend or foe, focusing on the closer character in sight.
 
 Erection/dripping wet : 
 Causes wisdom and intelligence malus. 
@@ -65,3 +80,8 @@ The character is body stinking until next rest.
 
 Sudden poo : the character loose half of his/her move, action and bonus action. Continue to poo the next turn on a failed test.
 The character is body stinking until next rest.
+
+Submitted : like paralized. Can do a test to get free.
+
+Meat shield : the character use a Submitted character as a Meat shield. Direct damages are redirected to the Submitted character.
+
