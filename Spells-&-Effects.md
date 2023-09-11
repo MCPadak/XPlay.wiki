@@ -1,7 +1,4 @@
 
-Tricks: Clothes removal, Malicious invisible clothes
-
-
 ## Spells :
 
 - Clothes removal : 
