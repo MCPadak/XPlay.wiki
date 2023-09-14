@@ -2,7 +2,7 @@
 ## Spells :
 
 - Clothes removal : 
-the target's clothes/armor fall on the ground on a failed test (so the target gains naked).  
+The target's clothes/armor are sent to inventory on a failed test (so the target gains naked).  
 Cause npc (except with nudist trait) to flee and come black later clothed. 
 
 - Malicious invisible clothes : the target goes naked for others on a failed test.
@@ -42,23 +42,21 @@ Cause npc (except with nudist trait) to flee and come black later clothed.
 
 - Naked :  
     - Condition : The character wears no armor/clothes or revealing Armor/clothes.
-    - Action : The target clothes / armor fall on the floor
-    - Out of combat : 
-    Causes fun npc tooltip dialogs. 
-    Causes proximity seduction.
-    - On combat : the npc will either put black his/her Armor or fight naked.
+    - Out of combat : Causes fun npcs tooltip dialogs. 
+    - On combat : the npc will either put back his/her Armor or fight naked.
 
 - Naked to others : 
     The clothes of the character are invisible, except for him/her.
-    Causes proximity seduction.
+    - Out of combat : Causes fun npcs tooltip dialogs.
 
 - Seduced (Charm overhaul, one day lasting): 
     - Out of combat : 
     Causes seduced/seducer fun tooltip dialogs for npc/npc.
     Causes players/npc special mild sex dialog option.
+    No revenge
 
 - Proximity seduction :  
-    Create an AoE around the target that cause creatures in the zone goes seduced on a failed test.
+    Create an AoE around the target that cast charm in the zone.
 
 - Lust : 
     Cause erection/dripping wet.
@@ -68,11 +66,10 @@ Cause npc (except with nudist trait) to flee and come black later clothed.
     The character is consentant to any sexual relation.
     The character may start masturbating on a failed test.
     - In combat : 
-    The character in lust will either go Seduced, or will try to assault the lust inspiring character.
+    The character in lust will either go Seduced, or .
     When the combat is over, the charmed character will ask for sex. If satisfied he will become friendly, otherwise he will turn agressive.
 - Proximity lust
-The affected character appears incredibly hot to everyone around !
-Cause lust on failed test, seduced otherwise.
+    Cause lust on failed test.
 
 - Dominated : the join your party as long as his dominated.
 - Proximity domination:  
