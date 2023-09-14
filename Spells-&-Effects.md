@@ -52,24 +52,23 @@ Cause npc (except with nudist trait) to flee and come black later clothed.
     The clothes of the character are invisible, except for him/her.
     Causes proximity seduction.
 
-- Seduced : 
+- Seduced (Charm overhaul, one day lasting): 
     - Out of combat : 
     Causes seduced/seducer fun tooltip dialogs for npc/npc.
-    Causes players/npc special dialog option leading to charisma test and mild sex scenes, offering various avantages/inconvenients afterward.
-    - In combat : 
-    Ennemies affected will attack others character of your party than the seducer, if possible.
+    Causes players/npc special mild sex dialog option.
+
 - Proximity seduction :  
     Create an AoE around the target that cause creatures in the zone goes seduced on a failed test.
 
 - Lust : 
     Cause erection/dripping wet.
     - Out of combat :  
-    Cause fun tooltip dialogs for npc/npc, may cause them to leave to a discrete place and have sex.
-    Cause npc/players special dialog options leading to intense sex and offering various avantages/disavantages afterward.
+    Cause fun tooltip dialogs for npc/npc, may cause them to leave to a discrete place and have sex (both must have lust)
+    Causes players/npc special mild sex dialog option.
     The character is consentant to any sexual relation.
     The character may start masturbating on a failed test.
     - In combat : 
-    The character in lust will either go Charmed, or will try to abuse the lust inspiring character.
+    The character in lust will either go Seduced, or will try to assault the lust inspiring character.
     When the combat is over, the charmed character will ask for sex. If satisfied he will become friendly, otherwise he will turn agressive.
 - Proximity lust
 The affected character appears incredibly hot to everyone around !
